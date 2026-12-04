@@ -102,24 +102,22 @@ def detect_eyes(img):
         cv2.rectangle(face_img, (x, y), (x + w, y + h), (255, 255, 255), 2)
     return face_img
 
-result_withglass_faces = detect_face(withglass)
-plt.imshow(result_withglass_faces, cmap='gray')
-plt.title("Faces in With Glasses Image")
-plt.show()
+plt.imshow(image_rgb)
+plt.title("Original Image")
+plt.axis('off')
 
-result_group_faces = detect_face(group)
-plt.imshow(result_group_faces, cmap='gray')
-plt.title("Faces in Group Image")
-plt.show()
+# Canny Edge Detection
+plt.imshow(edges, cmap='gray')
+plt.title("Canny Edge Detection")
+plt.axis('off')
 
-result_withglass_eyes = detect_eyes(withglass)
-plt.imshow(result_withglass_eyes, cmap='gray')
-plt.title("Eyes in With Glasses Image")
-plt.show()
+rplt.imshow(cv2.cvtColor(result_image, cv2.COLOR_BGR2RGB))
+plt.title("Handwriting Detection")
+plt.axis('off')
 
-result_group_eyes = detect_eyes(group)
-plt.imshow(result_group_eyes, cmap='gray')
-plt.title("Eyes in Group Image")
+plt.imshow(image_rgb)
+plt.title("Object Detection with MobileNet-SSD")
+plt.axis("off")
 plt.show()
 ```
 # OUTPUT:

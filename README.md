@@ -1,4 +1,4 @@
-# Detection-with-Haar-Cascades
+# Face Detection with Haar Cascades
 # Aim
 To write a Python program using OpenCV to perform the following image manipulations:
 i) Extract ROI from an image.
